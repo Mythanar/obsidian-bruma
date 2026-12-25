@@ -50,6 +50,12 @@ An accent color chosen in **Settings → Appearance** replaces the one in the pa
 2. Put both files in `<your vault>/.obsidian/themes/Bruma/`.
 3. Select **Bruma** in **Settings → Appearance → Themes**.
 
+## Support
+
+Built by [Mythanar](https://mythanar.com). Bruma is free. If you enjoy it, you can buy me a coffee:
+
+<a href="https://ko-fi.com/V1G5250ECI" target="_blank"><img height="36" src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a>
+
 ## License
 
 The theme is released under the [MIT License](LICENSE).
