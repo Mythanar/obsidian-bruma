@@ -1,0 +1,63 @@
+# Bruma
+
+A low-stimulation theme for [Obsidian](https://obsidian.md): soft contrast, few lines and one accent color, with a quiet landscape behind the interface and a plain background for your notes.
+
+*Bruma* is Spanish for mist.
+
+Works in light and dark mode.
+
+## Features
+
+- **Nine palettes**, each with a light and a dark version: Bruma, Violet, Graphite, Mist blue, Forest, Cocoa, Near black, Golden and Dusk.
+- **Background photo** tinted to match the palette. It sits behind the sidebars and tabs, never behind the note, and is left out when printing or exporting to PDF. Desktop only.
+- **Callouts with one color per type**, all with the same lightness and saturation, so none stands out more than the rest.
+- **Round task icons** for open, in progress, done and cancelled tasks. Done tasks are dimmed, not struck through, and icons follow the text size.
+- **Internal and external links in different colors**: internal links use your accent color, external links are always blue.
+- **Embedded fonts**: nothing is loaded from the internet.
+
+## Requirements
+
+- Obsidian 1.16.0 or later.
+- Optional: the [Style Settings](https://github.com/community-archive/obsidian-style-settings) plugin, to change the options below. The theme works without it, using the default values.
+
+## Options
+
+| Section | Option | Default |
+| --- | --- | --- |
+| Colors | Palette | Bruma |
+| Colors | Bold color and italic color: theme default, off or custom | Theme default |
+| Background photo | Show photo | On |
+| Background photo | Photo intensity | 45% |
+| Typography | Text font: Literata, Ubuntu or None | Literata |
+| Typography | Heading font: Tuffy, Literata or None | Tuffy |
+| Headings | Horizontal line below headings | Off |
+| Callouts | Style: background color, transparent with colored border, or dark without border | Background color |
+| Tags | Tag border | On |
+| Page | Page width | 800 px |
+| Page | Note shadow: inner, drop or none | Inner |
+
+**None** uses Obsidian's own font. A text font set in **Settings → Appearance → Font** takes precedence over the theme's text font.
+
+**Page width** needs **Readable line length** turned on in **Settings → Editor**.
+
+An accent color chosen in **Settings → Appearance** replaces the one in the palette. Its lightness is adjusted so it stays readable.
+
+## Manual installation
+
+1. Download `manifest.json` and `theme.css`.
+2. Put both files in `<your vault>/.obsidian/themes/Bruma/`.
+3. Select **Bruma** in **Settings → Appearance → Themes**.
+
+## License
+
+The theme is released under the [MIT License](LICENSE).
+
+The fonts embedded in `theme.css` are subsets with their own licenses, which are not changed by the theme's license:
+
+| Font | Author | License |
+| --- | --- | --- |
+| [Literata](https://github.com/googlefonts/literata) | The Literata Project Authors | SIL Open Font License 1.1 |
+| [Tuffy](https://tulrich.com/fonts/) | Thatcher Ulrich, Karoly Barta and Michael Everson | Public domain |
+| Ubuntu derivative Bruma, based on [Ubuntu](https://design.ubuntu.com/font) | Canonical Ltd. | Ubuntu Font Licence 1.0 |
+
+The full text of the SIL and Ubuntu licenses is at the end of `theme.css`.
