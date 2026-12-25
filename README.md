@@ -1,5 +1,7 @@
 # Bruma
 
+![Bruma theme for Obsidian, in dark and light mode, with its nine palettes](images/cover.png)
+
 A low-stimulation theme for [Obsidian](https://obsidian.md): soft contrast, few lines and one accent color, with a quiet landscape behind the interface and a plain background for your notes.
 
 *Bruma* is Spanish for mist.
