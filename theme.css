@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bruma · tema de baja estimulación para Obsidian
-   v1.0.0 · Paletas, foto, tipografías, avisos y página, ajustables en Style Settings
+   v1.0.1 · Paletas, foto, tipografías, avisos y página, ajustables en Style Settings
    Criterios de diseño (pocos estímulos, un solo foco, señales sin ambigüedad);
    no hay estudios que validen este tema.
    Claro por defecto: los valores del modo claro viven en body y los del oscuro
@@ -439,11 +439,22 @@ body {
 body.theme-dark {
   --lt-pinned-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
 }
-body:not(.is-mobile) .workspace .mod-root .workspace-tabs:not(.mod-stacked) .workspace-tab-header:has(.workspace-tab-header-status-icon.mod-pinned) .workspace-tab-header-inner {
-  padding: 0 12px;
-  box-shadow: var(--lt-pinned-shadow);
+/* La sombra la pinta el propio elemento de la chincheta, extendido sobre el tab */
+body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .workspace-tab-header-inner {
+  position: relative;
 }
-body:not(.is-mobile) .workspace .mod-root .workspace-tabs:not(.mod-stacked) .workspace-tab-header:has(.workspace-tab-header-status-icon.mod-pinned) .workspace-tab-header-status-container {
+body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .workspace-tab-header-status-container {
+  position: static;
+  padding-inline-end: 4px;
+}
+body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .workspace-tab-header-status-icon.mod-pinned {
+  position: absolute;
+  inset: 0;
+  border-radius: 100px;
+  box-shadow: var(--lt-pinned-shadow);
+  pointer-events: none;
+}
+body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .workspace-tab-header-status-icon.mod-pinned > svg {
   display: none;
 }
 
@@ -665,17 +676,13 @@ body.css-settings-manager:not(.lt-tag-border) {
   --tag-border-width: 0px;
 }
 
-/* Enlaces: subrayado fino y separado del texto */
-.markdown-rendered :is(a.internal-link, a.external-link),
-.cm-s-obsidian :is(.cm-hmd-internal-link, .cm-link, .cm-url) .cm-underline,
-.cm-s-obsidian :is(.cm-hmd-internal-link, .cm-link, .cm-url).cm-underline {
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+/* Enlaces: subrayado fino y separado del texto; discontinuo si la nota no existe */
+body {
+  --link-decoration-thickness: 1px;
+  --link-unresolved-decoration-style: dashed;
 }
-.markdown-rendered a.is-unresolved,
-.cm-s-obsidian .cm-hmd-internal-link.is-unresolved .cm-underline {
-  text-decoration-style: dashed;
-  text-decoration-thickness: 1px;
+.markdown-rendered :is(a.internal-link, a.external-link),
+.cm-s-obsidian .cm-underline {
   text-underline-offset: 0.2em;
 }
 
