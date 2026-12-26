@@ -18,6 +18,22 @@ Works in light and dark mode.
 - **Internal and external links in different colors**: internal links use your accent color, external links are always blue.
 - **Embedded fonts**: nothing is loaded from the internet.
 
+## Screenshots
+
+### Palettes
+
+![The nine Bruma palettes, each shown half in dark mode and half in light mode](images/palettes.png)
+
+### Tabs and note shadow
+
+Pinned tabs look pressed in and show their name instead of a pin. The note can have an inner shadow (default), a drop shadow or none.
+
+![Close-up of two pinned tabs next to the active tab. The light note uses the optional drop shadow, the dark note uses the default inner shadow](images/pinned-tabs.png)
+
+### Callouts
+
+![Six callout types, each with its own soft color, in light and dark mode](images/callouts.png)
+
 ## Requirements
 
 - Obsidian 1.16.0 or later.
@@ -67,7 +83,11 @@ Write the character between the brackets. Uppercase and lowercase letters are di
 
 Any other character shows a gray ring.
 
+![Icons for 24 task statuses, in light and dark mode](images/task-statuses.png)
+
 With **Fire and water icons** turned on, open tasks are a flame, tasks in progress a burning flame, done tasks a drop of water and cancelled tasks a trash can.
+
+![A task list with the optional icons: flames for open tasks, drops of water for done ones and a trash can for the cancelled one](images/fire-and-water.png)
 
 ## Manual installation
 
