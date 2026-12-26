@@ -13,7 +13,8 @@ Works in light and dark mode.
 - **Nine palettes**, each with a light and a dark version: Bruma, Violet, Graphite, Mist blue, Forest, Cocoa, Near black, Golden and Dusk.
 - **Background photo** tinted to match the palette. It sits behind the sidebars and tabs, never behind the note, and is left out when printing or exporting to PDF. Desktop only.
 - **Callouts with one color per type**, all with the same lightness and saturation, so none stands out more than the rest.
-- **Round task icons** for open, in progress, done and cancelled tasks. Done tasks are dimmed, not struck through, and icons follow the text size.
+- **Round task icons** for open, in progress, done and cancelled tasks. Done tasks are dimmed, not struck through, and icons follow the text size. Optionally, a flame for open tasks and a drop of water for done ones.
+- **Icons for 20 more task statuses**, such as important, question, idea or scheduled. See [Task statuses](#task-statuses).
 - **Internal and external links in different colors**: internal links use your accent color, external links are always blue.
 - **Embedded fonts**: nothing is loaded from the internet.
 
@@ -34,6 +35,7 @@ Works in light and dark mode.
 | Typography | Heading font: Tuffy, Literata or None | Tuffy |
 | Headings | Horizontal line below headings | Off |
 | Callouts | Style: background color, transparent with colored border, or dark without border | Background color |
+| Tasks | Fire and water icons | Off |
 | Tags | Tag border | On |
 | Page | Page width | 800 px |
 | Page | Note shadow: inner, drop or none | Inner |
@@ -43,6 +45,29 @@ Works in light and dark mode.
 **Page width** needs **Readable line length** turned on in **Settings → Editor**.
 
 An accent color chosen in **Settings → Appearance** replaces the one in the palette. Its lightness is adjusted so it stays readable.
+
+## Task statuses
+
+Write the character between the brackets. Uppercase and lowercase letters are different statuses.
+
+| Write | Status | Write | Status |
+| --- | --- | --- | --- |
+| `- [ ]` | To do | `- [S]` | Amount |
+| `- [/]` | In progress | `- ["]` | Quote |
+| `- [x]` | Done | `- [I]` | Idea |
+| `- [-]` | Cancelled | `- [p]` | Pro |
+| `- [>]` | Rescheduled | `- [c]` | Con |
+| `- [<]` | Scheduled | `- [b]` | Bookmark |
+| `- [!]` | Important | `- [u]` | Up |
+| `- [?]` | Question | `- [d]` | Down |
+| `- [*]` | Star | `- [r]` | Rule or law |
+| `- [n]` | Note | `- [L]` | Language or translation |
+| `- [l]` | Location | `- [t]` | Time |
+| `- [i]` | Information | `- [T]` | Telephone |
+
+Any other character shows a gray ring.
+
+With **Fire and water icons** turned on, open tasks are a flame, tasks in progress a burning flame, done tasks a drop of water and cancelled tasks a trash can.
 
 ## Manual installation
 

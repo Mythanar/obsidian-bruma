@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bruma · tema de baja estimulación para Obsidian
-   v1.0.1 · Paletas, foto, tipografías, avisos y página, ajustables en Style Settings
+   v1.1.0 · Paletas, foto, tipografías, avisos y página, ajustables en Style Settings
    Criterios de diseño (pocos estímulos, un solo foco, señales sin ambigüedad);
    no hay estudios que validen este tema.
    Claro por defecto: los valores del modo claro viven en body y los del oscuro
@@ -463,20 +463,19 @@ body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .works
    Sin tachar. Iconos redondos en SVG propio; el estado lo dan la
    forma y el color: aro (pendiente), aro con medio círculo (en curso) y círculo
    relleno con check (hecha). Pendiente y en curso comparten color; "importante"
-   queda reservado para avisos. Cualquier otro estado ([-], [!], [?]…) lleva un
-   aro en color secundario, para no hacerlo pasar por hecho.
+   queda reservado para avisos. Los demás estados ([!], [?], [i]…) tienen su
+   propio icono; uno desconocido lleva un aro en color secundario, para no
+   hacerlo pasar por hecho. Opcional: llama y gota en lugar de los círculos.
    ========================================================================== */
 body {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977502%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977502%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23977502%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%233F6B47%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23F1EEE7%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%235C646B%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-dark {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23E6BC36%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23E6BC36%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23E6BC36%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%239CC3A0%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%2323262A%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 body {
@@ -561,16 +560,136 @@ li.task-list-item:is([data-task="x"], [data-task="X"], [data-task="-"]) > p > in
   background-repeat: no-repeat;
 }
 
+/* Resto de estados: una silueta por estado, teñida con el color de su grupo.
+   Gris: datos y fechas. Azul: preguntas e información. Ámbar: lo que se guarda.
+   Verde y rojo: a favor y en contra. Sin icono propio, aro gris. */
+body {
+  --lt-task-gray: rgb(var(--lt-muted-rgb));
+  --lt-task-green: rgb(var(--lt-done-rgb));
+  --lt-task-red: rgb(var(--lt-important-rgb));
+  --lt-task-blue: #2F6C97;
+  --lt-task-amber: #B06C08;
+}
+body.theme-dark {
+  --lt-task-blue: #7DB4DC;
+  --lt-task-amber: #E6BC5A;
+}
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%227.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.6%22/%3E%3C/svg%3E");
+}
+/* Reprogramada */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='>'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M4.4%204H15.6Q17.4%204%2017.4%205.8V15.6Q17.4%2017.4%2015.6%2017.4H4.4Q2.6%2017.4%202.6%2015.6V5.8Q2.6%204%204.4%204ZM2.6%207.8H17.4M6.6%202.2V4M13.4%202.2V4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M8.6%2010.2L11.2%2012.6L8.6%2015%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.9%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Programada */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='<'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M4.4%204H15.6Q17.4%204%2017.4%205.8V15.6Q17.4%2017.4%2015.6%2017.4H4.4Q2.6%2017.4%202.6%2015.6V5.8Q2.6%204%204.4%204ZM2.6%207.8H17.4M6.6%202.2V4M13.4%202.2V4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M6.6%2011.2h.01M10%2011.2h.01M13.4%2011.2h.01M6.6%2014.4h.01M10%2014.4h.01%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Importante */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='!'] {
+  --lt-task-color: var(--lt-task-red);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%202.6L18.2%2016.9H1.8Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M10%207.8V11.4M10%2014.2h.01%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Pregunta */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='?'] {
+  --lt-task-color: var(--lt-task-blue);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M5.9%206.8C5.9%204.4%207.7%202.7%2010%202.7S14.1%204.3%2014.1%206.5C14.1%209.4%2010%209.6%2010%2012.6M10%2016.9h.01%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Destacada */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='*'] {
+  --lt-task-color: var(--lt-task-amber);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10.0%202.3L12.3%207.5L18.0%208.1L13.7%2011.9L14.9%2017.5L10.0%2014.6L5.1%2017.5L6.3%2011.9L2.0%208.1L7.7%207.5Z%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Nota */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='n'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M11.6%202.2H5.8Q4%202.2%204%204V16Q4%2017.8%205.8%2017.8H14.2Q16%2017.8%2016%2016V6.6ZM7.2%2010H12.8M7.2%2013.6H12.8%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Lugar */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='l'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%2018.2C6.2%2014.6%203.8%2011.4%203.8%208.2C3.8%204.6%206.6%201.8%2010%201.8S16.2%204.6%2016.2%208.2C16.2%2011.4%2013.8%2014.6%2010%2018.2Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%228.2%22%20r%3D%222.3%22/%3E%3C/svg%3E");
+}
+/* Información */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='i'] {
+  --lt-task-color: var(--lt-task-blue);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%201.9A8.1%208.1%200%201%201%2010%2018.1A8.1%208.1%200%201%201%2010%201.9Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M10%209.4V14M10%206.2h.01%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Importe */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='S'] {
+  --lt-task-color: var(--lt-task-green);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%201.9A8.1%208.1%200%201%201%2010%2018.1A8.1%208.1%200%201%201%2010%201.9Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M12.7%207.6C12.2%206.7%2011.2%206.3%2010%206.3C8.4%206.3%207.3%207%207.3%208.1C7.3%2010.8%2012.8%209.2%2012.8%2011.9C12.8%2013%2011.6%2013.7%2010%2013.7C8.7%2013.7%207.6%2013.2%207.1%2012.3M10%204.7V6.3M10%2013.7V15.3%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Cita */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='"'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M3%2010.2C3%206.6%204.8%204.6%208.0%204V6.4C6.8%206.8%206.1%207.6%206.0%209H8.4V15H3Z%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M11.4%2010.2C11.4%206.6%2013.2%204.6%2016.4%204V6.4C15.2%206.8%2014.5%207.6%2014.4%209H16.8V15H11.4Z%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Idea */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='I'] {
+  --lt-task-color: var(--lt-task-amber);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M7.3%2014C5.6%2012.8%204.2%2010.8%204.2%208.2C4.2%204.8%206.8%201.9%2010%201.9S15.8%204.8%2015.8%208.2C15.8%2010.8%2014.4%2012.8%2012.7%2014ZM8%2017.8H12%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* A favor */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='p'] {
+  --lt-task-color: var(--lt-task-green);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M6.2%209L9.3%202.6C10.7%202.6%2011.6%203.6%2011.4%205L10.9%207.8H15.6C16.9%207.8%2017.7%208.9%2017.4%2010.1L16%2015.9C15.8%2016.8%2015%2017.4%2014.1%2017.4H6.2ZM6.2%209H2.8V17.4H6.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* En contra */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='c'] {
+  --lt-task-color: var(--lt-task-red);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M6.2%209L9.3%202.6C10.7%202.6%2011.6%203.6%2011.4%205L10.9%207.8H15.6C16.9%207.8%2017.7%208.9%2017.4%2010.1L16%2015.9C15.8%2016.8%2015%2017.4%2014.1%2017.4H6.2ZM6.2%209H2.8V17.4H6.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%20transform%3D%22matrix%281%200%200%20-1%200%2020%29%22/%3E%3C/svg%3E");
+}
+/* Marcador */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='b'] {
+  --lt-task-color: var(--lt-task-amber);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M5.4%202.4H14.6V17.4L10%2013.6L5.4%2017.4Z%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Sube */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='u'] {
+  --lt-task-color: var(--lt-task-green);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%2016.8V3.4M4.4%209L10%203.4L15.6%209%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Baja */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='d'] {
+  --lt-task-color: var(--lt-task-red);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%203.2V16.6M4.4%2011L10%2016.6L15.6%2011%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Norma */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='r'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%202V17.4M6.2%2017.4H13.8M3.6%204.8H16.4M4.6%205L1.8%2011.4C2.8%2013.4%206.4%2013.4%207.4%2011.4ZM15.4%205L12.6%2011.4C13.6%2013.4%2017.2%2013.4%2018.2%2011.4Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Idioma */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='L'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M1.8%204.4H10.8M6.3%202.2V4.4M9%204.4C8.2%207.8%205.6%2010.4%202.2%2011.8M3.9%207.2C4.7%209%206.2%2010.5%208.2%2011.4M9.8%2018L14%208.4L18.2%2018M11.3%2014.9H16.7%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Hora */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='t'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%201.9A8.1%208.1%200%201%201%2010%2018.1A8.1%208.1%200%201%201%2010%201.9Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M10%205.6V10L13%2011.8%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+/* Teléfono */
+:is(input.task-list-item-checkbox, li.task-list-item)[data-task='T'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M6.8%202.6L8.4%206.4L6.5%208.2C7.4%2010.4%209.6%2012.6%2011.8%2013.5L13.6%2011.6L17.4%2013.2V15.6C17.4%2016.7%2016.5%2017.5%2015.4%2017.4C8.6%2016.9%203.1%2011.4%202.6%204.6C2.5%203.5%203.3%202.6%204.4%202.6Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+
 :is(input.task-list-item-checkbox[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]), li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > input.task-list-item-checkbox, li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > p > input.task-list-item-checkbox),
 :is(input.task-list-item-checkbox[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]), li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > input.task-list-item-checkbox, li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > p > input.task-list-item-checkbox):checked,
 :is(input.task-list-item-checkbox[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]), li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > input.task-list-item-checkbox, li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > p > input.task-list-item-checkbox):hover,
 :is(input.task-list-item-checkbox[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]), li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > input.task-list-item-checkbox, li.task-list-item[data-task]:not([data-task=""], [data-task=" "], [data-task="/"], [data-task="x"], [data-task="X"], [data-task="-"]) > p > input.task-list-item-checkbox):checked:hover {
   border-color: transparent;
-  background-color: transparent;
-  background-image: var(--lt-task-other);
-  background-size: 100% 100%;
-  background-origin: border-box;
-  background-repeat: no-repeat;
+  border-radius: 0;
+  background-color: var(--lt-task-color);
+  background-image: none;
+  -webkit-mask: var(--lt-task-icon) center / 100% 100% no-repeat;
+  mask: var(--lt-task-icon) center / 100% 100% no-repeat;
+  transform: scale(1.15);
 }
 
 
@@ -585,6 +704,53 @@ li.task-list-item:is([data-task="x"], [data-task="X"], [data-task="-"]) > p > in
   background-size: 100% 100%;
   background-origin: border-box;
   background-repeat: no-repeat;
+}
+
+/* Fuego y agua (opcional, desactivado): llama en contorno (pendiente), llama
+   rellena (en curso), gota (hecha) y papelera (cancelada) */
+body {
+  --lt-task-fire: #B5441F;
+  --lt-task-water: #2F6C97;
+}
+body.theme-dark {
+  --lt-task-fire: #EE8A55;
+  --lt-task-water: #7DB4DC;
+}
+body.theme-dark.lt-palette-graphite {
+  --lt-task-fire: #DB9572;
+  --lt-task-water: #8FB0C8;
+}
+body.theme-dark.lt-palette-black {
+  --lt-task-fire: #DE8A5E;
+  --lt-task-water: #79A9CC;
+}
+body.lt-tasks-fire :is(input.task-list-item-checkbox, li.task-list-item):is([data-task=''], [data-task=' ']) {
+  --lt-task-color: var(--lt-task-fire);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10.6%201.2C11%204.6%2016.6%207.2%2016.6%2012.4C16.6%2016.1%2013.7%2018.8%2010%2018.8C6.3%2018.8%203.4%2016.1%203.4%2012.6C3.4%2010.2%204.6%208.3%206%206.9C6.3%208.2%207%209.1%208%209.4C7.8%206.2%208.6%203.2%2010.6%201.2Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+body.lt-tasks-fire :is(input.task-list-item-checkbox, li.task-list-item)[data-task='/'] {
+  --lt-task-color: var(--lt-task-fire);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10.6%201.2C11%204.6%2016.6%207.2%2016.6%2012.4C16.6%2016.1%2013.7%2018.8%2010%2018.8C6.3%2018.8%203.4%2016.1%203.4%2012.6C3.4%2010.2%204.6%208.3%206%206.9C6.3%208.2%207%209.1%208%209.4C7.8%206.2%208.6%203.2%2010.6%201.2ZM10.3%209.9C10.6%2011.7%2013%2012.6%2013%2015C13%2016.8%2011.7%2017.9%2010%2017.9C8.3%2017.9%207%2016.8%207%2015.1C7%2013.1%209.6%2012.2%2010.3%209.9Z%22%20fill-rule%3D%22evenodd%22/%3E%3C/svg%3E");
+}
+body.lt-tasks-fire :is(input.task-list-item-checkbox, li.task-list-item):is([data-task='x'], [data-task='X']) {
+  --lt-task-color: var(--lt-task-water);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M10%201.3C10.9%204.8%2016.4%208.4%2016.4%2012.8C16.4%2016.2%2013.6%2018.8%2010%2018.8C6.4%2018.8%203.6%2016.2%203.6%2012.8C3.6%208.4%209.1%204.8%2010%201.3Z%22/%3E%3C/svg%3E");
+}
+body.lt-tasks-fire :is(input.task-list-item-checkbox, li.task-list-item)[data-task='-'] {
+  --lt-task-color: var(--lt-task-gray);
+  --lt-task-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Cpath%20d%3D%22M3.6%205.4H16.4M7.6%205.2V3.4Q7.6%202.4%208.6%202.4H11.4Q12.4%202.4%2012.4%203.4V5.2M5%205.6L5.8%2016.4Q5.9%2017.8%207.3%2017.8H12.7Q14.1%2017.8%2014.2%2016.4L15%205.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E");
+}
+body.lt-tasks-fire :is(input.task-list-item-checkbox[data-task], li.task-list-item[data-task] > input.task-list-item-checkbox, li.task-list-item[data-task] > p > input.task-list-item-checkbox),
+body.lt-tasks-fire :is(input.task-list-item-checkbox[data-task], li.task-list-item[data-task] > input.task-list-item-checkbox, li.task-list-item[data-task] > p > input.task-list-item-checkbox):checked,
+body.lt-tasks-fire :is(input.task-list-item-checkbox[data-task], li.task-list-item[data-task] > input.task-list-item-checkbox, li.task-list-item[data-task] > p > input.task-list-item-checkbox):hover,
+body.lt-tasks-fire :is(input.task-list-item-checkbox[data-task], li.task-list-item[data-task] > input.task-list-item-checkbox, li.task-list-item[data-task] > p > input.task-list-item-checkbox):checked:hover {
+  border-color: transparent;
+  border-radius: 0;
+  background-color: var(--lt-task-color);
+  background-image: none;
+  -webkit-mask: var(--lt-task-icon) center / 100% 100% no-repeat;
+  mask: var(--lt-task-icon) center / 100% 100% no-repeat;
+  transform: scale(1.15);
 }
 
 /* Fuera el check que Obsidian pinta encima de cualquier estado marcado */
@@ -947,7 +1113,6 @@ body.theme-dark.lt-palette-violet {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23DFBB50%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23DFBB50%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23DFBB50%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%237FAE8C%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%2324222B%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-violet {
   --lt-bg: #EAE9EF;
@@ -966,7 +1131,6 @@ body.theme-light.lt-palette-violet {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%238E6E04%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%238E6E04%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%238E6E04%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296B3B%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EAE9EF%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%235E5A6C%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Grafito · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -987,7 +1151,6 @@ body.theme-dark.lt-palette-graphite {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D3B45D%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D3B45D%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23D3B45D%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%238C968D%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23232325%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-graphite {
   --lt-bg: #EBEBED;
@@ -1006,7 +1169,6 @@ body.theme-light.lt-palette-graphite {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23907006%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23907006%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23907006%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296D30%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EBEBED%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23585F6A%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Azul niebla · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -1027,7 +1189,6 @@ body.theme-dark.lt-palette-mist {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23DEBB55%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23DEBB55%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23DEBB55%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%237FA9A3%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23202733%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-mist {
   --lt-bg: #E7EBF1;
@@ -1046,7 +1207,6 @@ body.theme-light.lt-palette-mist {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%238E6E07%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%238E6E07%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%238E6E07%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23286960%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23E7EBF1%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23585F6A%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Bosque · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -1067,7 +1227,6 @@ body.theme-dark.lt-palette-forest {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D9B54E%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D9B54E%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23D9B54E%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%2388AE88%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23202824%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-forest {
   --lt-bg: #E9EFEC;
@@ -1086,7 +1245,6 @@ body.theme-light.lt-palette-forest {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23937205%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23937205%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23937205%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%232B712B%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23E9EFEC%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%2355655D%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Cacao · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -1107,7 +1265,6 @@ body.theme-dark.lt-palette-cocoa {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D8B44C%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23D8B44C%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23D8B44C%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%239CAC7E%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%232A2422%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-cocoa {
   --lt-bg: #EFEAE9;
@@ -1126,7 +1283,6 @@ body.theme-light.lt-palette-cocoa {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23906F04%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23906F04%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23906F04%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23516827%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EFEAE9%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%236A5D58%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Casi negro · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -1147,7 +1303,6 @@ body.theme-dark.lt-palette-black {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23CFAC44%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23CFAC44%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23CFAC44%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23729F80%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%2319191C%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23A3A6A8%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-black {
   --lt-bg: #EAEAED;
@@ -1166,7 +1321,6 @@ body.theme-light.lt-palette-black {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23906F04%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23906F04%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23906F04%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296D3E%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EAEAED%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%235D5D6F%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* Golden · oscuro (de Lighthouse) y claro (creado para Bruma) */
@@ -1187,7 +1341,6 @@ body.theme-dark.lt-palette-golden {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23FBC80C%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23FBC80C%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23FBC80C%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%239CC46F%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23141A10%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23B0AB8E%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-golden {
   --lt-accent-l-max: 0.52;
@@ -1207,7 +1360,6 @@ body.theme-light.lt-palette-golden {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977500%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977500%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23977500%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23466E19%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23F2EFE6%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23696449%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 /* Atardecer · oscuro y claro, creados para Bruma a partir de una ilustración:
    azul noche del bosque, violeta de los montes y rosa del cielo */
@@ -1228,7 +1380,6 @@ body.theme-dark.lt-palette-dusk {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23F5C84B%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23F5C84B%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23F5C84B%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%2393C8A9%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%2311162B%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23ABA3C0%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 body.theme-light.lt-palette-dusk {
   --lt-accent-l-max: 0.52;
@@ -1248,7 +1399,6 @@ body.theme-light.lt-palette-dusk {
   --lt-task-todo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977500%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E");
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977500%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23977500%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%232F6B57%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23FAEFF2%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
-  --lt-task-other: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23655877%22%20stroke-width%3D%223%22/%3E%3C/svg%3E");
 }
 
 /* @settings
@@ -1441,6 +1591,17 @@ settings:
       -
         label: Dark without border
         value: lt-callouts-dark
+  -
+    id: lt-tasks
+    title: Tasks
+    type: heading
+    level: 1
+  -
+    id: lt-tasks-fire
+    title: Fire and water icons
+    description: Open tasks are a flame, tasks in progress a burning flame, done tasks a drop of water and cancelled tasks a trash can. When off, they are round icons.
+    type: class-toggle
+    default: false
   -
     id: lt-tags
     title: Tags
