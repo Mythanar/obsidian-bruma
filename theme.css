@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bruma · tema de baja estimulación para Obsidian
-   v1.1.0 · Paletas, foto, tipografías, avisos y página, ajustables en Style Settings
+   v1.1.1 · Paletas, foto, tipografías, avisos, tareas y página, ajustables en Style Settings
    Criterios de diseño (pocos estímulos, un solo foco, señales sin ambigüedad);
    no hay estudios que validen este tema.
    Claro por defecto: los valores del modo claro viven en body y los del oscuro
@@ -222,7 +222,7 @@ body {
 
 /* Tamaño del texto de las notas: el del ajuste de Obsidian (Apariencia > Tamaño
    de fuente, que escribe --font-text-size en body) más 1 px. Con el valor por
-   defecto de Obsidian (16 px) salen los 17 px del brief, y el control sigue
+   defecto de Obsidian (16 px) salen los 17 px previstos, y el control sigue
    mandando: al subirlo o bajarlo, las notas suben o bajan con él. */
 .markdown-source-view,
 .markdown-preview-view,
@@ -232,7 +232,7 @@ body {
 }
 
 /* ==========================================================================
-   D. Espacio y formas (fase 2)
+   D. Espacio y formas
    Se agrupa con espacio, no con líneas ni cajas: las divisiones entre paneles
    las marca el cambio de fondo, no un filete.
    ========================================================================== */
@@ -331,7 +331,7 @@ body:not(.lt-heading-hline) {
 }
 
 /* ==========================================================================
-   E. Barras laterales discretas (fase 2)
+   E. Barras laterales discretas
    Obsidian ya las pliega, pero el tema no puede plegarlas por sí solo: se
    atenúa el contenido, no el panel, y vuelve al 100 % con el ratón encima o
    con el foco dentro (p. ej. al buscar). Sin transición: el cambio es seco.
@@ -459,7 +459,7 @@ body:not(.is-mobile) .workspace .mod-root .workspace-tab-header-container .works
 }
 
 /* ==========================================================================
-   H. Tareas (fase 3)
+   H. Tareas
    Sin tachar. Iconos redondos en SVG propio; el estado lo dan la
    forma y el color: aro (pendiente), aro con medio círculo (en curso) y círculo
    relleno con check (hecha). Pendiente y en curso comparten color; "importante"
@@ -762,7 +762,7 @@ body.lt-tasks-fire :is(input.task-list-item-checkbox[data-task], li.task-list-it
 }
 
 /* ==========================================================================
-   I. Enlaces, avisos, etiquetas, código y tablas (fase 4)
+   I. Enlaces, avisos, etiquetas, código y tablas
    Pocas señales: el color de enlace solo para enlaces; un color por tipo
    de aviso; todo lo demás, texto, secundario y superficie.
    ========================================================================== */
@@ -1085,17 +1085,17 @@ body.lt-palette-dusk {
 }
 
 /* ==========================================================================
-   J. Paletas, tomadas de Lighthouse
+   J. Paletas
    Se eligen en Style Settings. Cada una cambia fondo, superficie, texto y los
    colores de pendiente, hecha e importante. Se ajustan a los papeles de color de
    Bruma: un solo enlace y un solo secundario.
-   Oscuro: los colores de Lighthouse (enlace y secundario de Bruma, salvo en
-   Golden, que trae los suyos). Claro: Lighthouse no lo tiene; se derivó de cada
-   oscura (mismo tono, claridad invertida, colores oscurecidos hasta 4,7:1 o más
-   sobre fondo y superficie).
+   Cada una tiene versión oscura y clara. La clara se derivó de la oscura
+   (mismo tono, claridad invertida, colores oscurecidos hasta 4,7:1 o más sobre
+   fondo y superficie). Comparten enlace y secundario, salvo Golden y
+   Atardecer, que traen los suyos.
    ========================================================================== */
 
-/* Violeta · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Violeta · oscuro y claro */
 body.theme-dark.lt-palette-violet {
   --lt-bg: #24222B;
   --lt-surface: #2C2A34;
@@ -1133,7 +1133,7 @@ body.theme-light.lt-palette-violet {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296B3B%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EAE9EF%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Grafito · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Grafito · oscuro y claro */
 body.theme-dark.lt-palette-graphite {
   --lt-bg: #232325;
   --lt-surface: #2C2C2F;
@@ -1171,7 +1171,7 @@ body.theme-light.lt-palette-graphite {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296D30%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EBEBED%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Azul niebla · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Azul niebla · oscuro y claro */
 body.theme-dark.lt-palette-mist {
   --lt-bg: #202733;
   --lt-surface: #283142;
@@ -1209,7 +1209,7 @@ body.theme-light.lt-palette-mist {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23286960%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23E7EBF1%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Bosque · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Bosque · oscuro y claro */
 body.theme-dark.lt-palette-forest {
   --lt-bg: #202824;
   --lt-surface: #29322D;
@@ -1247,7 +1247,7 @@ body.theme-light.lt-palette-forest {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%232B712B%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23E9EFEC%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Cacao · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Cacao · oscuro y claro */
 body.theme-dark.lt-palette-cocoa {
   --lt-bg: #2A2422;
   --lt-surface: #342D2A;
@@ -1285,7 +1285,7 @@ body.theme-light.lt-palette-cocoa {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23516827%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EFEAE9%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Casi negro · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Casi negro · oscuro y claro */
 body.theme-dark.lt-palette-black {
   --lt-bg: #19191C;
   --lt-surface: #222226;
@@ -1323,7 +1323,7 @@ body.theme-light.lt-palette-black {
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23296D3E%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23EAEAED%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
 
-/* Golden · oscuro (de Lighthouse) y claro (creado para Bruma) */
+/* Golden · oscuro y claro */
 body.theme-dark.lt-palette-golden {
   --lt-bg: #141A10;
   --lt-surface: #1E2417;
@@ -1361,7 +1361,7 @@ body.theme-light.lt-palette-golden {
   --lt-task-doing: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%229.1%22%20fill%3D%22none%22%20stroke%3D%22%23977500%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M10%204.5a5.5%205.5%200%200%201%200%2011z%22%20fill%3D%22%23977500%22/%3E%3C/svg%3E");
   --lt-task-done: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2020%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22%23466E19%22/%3E%3Cpath%20d%3D%22M5.8%2010.3l2.8%202.8%205.6-5.8%22%20fill%3D%22none%22%20stroke%3D%22%23F2EFE6%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 }
-/* Atardecer · oscuro y claro, creados para Bruma a partir de una ilustración:
+/* Atardecer · oscuro y claro, a partir de una ilustración:
    azul noche del bosque, violeta de los montes y rosa del cielo */
 body.theme-dark.lt-palette-dusk {
   --lt-bg: #11162B;
@@ -1414,7 +1414,7 @@ settings:
   -
     id: lt-palette
     title: Palette
-    description: Changes the background, surface, text and task colors, in dark mode (Lighthouse colors) and in light mode (version made for Bruma).
+    description: Changes the colors of the interface, notes, tasks and background photo. Each palette has a light and a dark version.
     type: class-select
     allowEmpty: false
     default: lt-palette-default
@@ -1506,7 +1506,7 @@ settings:
   -
     id: lt-photo
     title: Show photo
-    description: Landscape behind the whole interface except the note, tinted to match the palette. It looks lighter in light mode and is left out when printing or exporting to PDF.
+    description: Landscape behind the whole interface except the note, tinted to match the palette. Desktop only. It looks lighter in light mode and is left out when printing or exporting to PDF.
     type: class-toggle
     default: true
   -
@@ -1599,7 +1599,7 @@ settings:
   -
     id: lt-tasks-fire
     title: Fire and water icons
-    description: Open tasks are a flame, tasks in progress a burning flame, done tasks a drop of water and cancelled tasks a trash can. When off, they are round icons.
+    description: Open tasks are an outlined flame, tasks in progress a solid flame, done tasks a drop of water and cancelled tasks a trash can. When off, all four are round icons.
     type: class-toggle
     default: false
   -
@@ -1631,7 +1631,7 @@ settings:
   -
     id: lt-note-shadow-style
     title: Note shadow
-    description: Inner sinks the note below the sidebars, outer lifts it above them.
+    description: Inner shadow sinks the note below the sidebars. Drop shadow lifts it above them.
     type: class-select
     allowEmpty: false
     default: lt-note-shadow-inner

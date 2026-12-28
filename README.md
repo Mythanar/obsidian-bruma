@@ -85,7 +85,7 @@ Any other character shows a gray ring.
 
 ![Icons for 24 task statuses, in light and dark mode](images/task-statuses.png)
 
-With **Fire and water icons** turned on, open tasks are a flame, tasks in progress a burning flame, done tasks a drop of water and cancelled tasks a trash can.
+With **Fire and water icons** turned on, open tasks are an outlined flame, tasks in progress a solid flame, done tasks a drop of water and cancelled tasks a trash can.
 
 ![A task list with the optional icons: flames for open tasks, drops of water for done ones and a trash can for the cancelled one](images/fire-and-water.png)
 
